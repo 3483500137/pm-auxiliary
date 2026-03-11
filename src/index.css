@@ -528,8 +528,6 @@ body {
   line-height: 1.6;
 }
 
-@import './pages/Pages.css';
-
 @media (max-width: 768px) {
   .module-grid {
     grid-template-columns: 1fr;

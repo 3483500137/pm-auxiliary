@@ -32,13 +32,13 @@ function Requirements() {
 
   const handleExport = () => {
     const data = requirements.map(req => ({
-      标题：req.title,
-      描述：req.description,
-      优先级：req.priority,
-      状态：req.status,
-      模块：req.module,
-      版本：req.version,
-      创建时间: new Date(req.createdAt).toLocaleDateString()
+      '标题': req.title,
+      '描述': req.description,
+      '优先级': req.priority,
+      '状态': req.status,
+      '模块': req.module,
+      '版本': req.version,
+      '创建时间': new Date(req.createdAt).toLocaleDateString()
     }))
 
     const ws = XLSX.utils.json_to_sheet(data)

@@ -6,6 +6,8 @@ import Prototypes from './pages/Prototypes'
 import Schedule from './pages/Schedule'
 import Analytics from './pages/Analytics'
 import Settings from './pages/Settings'
+import './index.css'
+import './pages/Pages.css'
 
 function App() {
   return (
